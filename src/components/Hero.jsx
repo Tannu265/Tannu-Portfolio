@@ -27,8 +27,8 @@ const Hero = () => {
            <div className='flex flex-wrap gap-4'>
             <a href='#projects' className='px-6 py-3 bg-teal-600 rounded-lg font-medium hover:bg-teal-700 transition duration-300 shadow-lg shadow-teal-900/40'>View Work</a>
             <a
-              href='/resume/Tannu_Jha_Full_Stack_Developer.pdf'
-              download="annu_Jha_Full_Stack_Developer.pdf"
+              href='/resume/Tannu Jha_Software Developer.pdf'
+              download="Tannu Jha_Software Developer.pdf"
               className='px-6 py-3 rounded-lg font-medium border border-emerald-500 text-emerald-300 hover:bg-emerald-500 hover:text-white transition duration-300'
             >
               Download Resume
